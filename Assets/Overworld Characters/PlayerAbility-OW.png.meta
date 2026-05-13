@@ -1,0 +1,442 @@
+fileFormatVersion: 2
+guid: fded3ebf1533f8d4c896e80caf654d6e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2075264856832085636
+    second: PlayerAbility-OW_0
+  - first:
+      213: 7009352580622851656
+    second: PlayerAbility-OW_1
+  - first:
+      213: 5615408019794697758
+    second: PlayerAbility-OW_2
+  - first:
+      213: -7187076361571235217
+    second: PlayerAbility-OW_3
+  - first:
+      213: 4988279784331300202
+    second: PlayerAbility-OW_4
+  - first:
+      213: 2383328089770939104
+    second: PlayerAbility-OW_5
+  - first:
+      213: -8662455274261941298
+    second: PlayerAbility-OW_6
+  - first:
+      213: -629682723835491922
+    second: PlayerAbility-OW_7
+  - first:
+      213: 1120460405386855860
+    second: PlayerAbility-OW_8
+  - first:
+      213: 4263343112091674739
+    second: PlayerAbility-OW_9
+  - first:
+      213: -5784633315133872251
+    second: PlayerAbility-OW_10
+  - first:
+      213: -5873189533275215312
+    second: PlayerAbility-OW_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 32
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlayerAbility-OW_0
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 5313
+        width: 870
+        height: 1769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 48e045e5462dccc10800000000000000
+      internalID: 2075264856832085636
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_1
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 5313
+        width: 870
+        height: 1738
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e1e71f809364160800000000000000
+      internalID: 7009352580622851656
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_2
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 5313
+        width: 870
+        height: 1769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1e1eb0a7dfeded40800000000000000
+      internalID: 5615408019794697758
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_3
+      rect:
+        serializedVersion: 2
+        x: 2804
+        y: 5313
+        width: 870
+        height: 1738
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6a80feb020624c90800000000000000
+      internalID: -7187076361571235217
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_4
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 3542
+        width: 808
+        height: 1769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6d4459e80ee93540800000000000000
+      internalID: 4988279784331300202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_5
+      rect:
+        serializedVersion: 2
+        x: 998
+        y: 3542
+        width: 808
+        height: 1738
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e2d10e2548431120800000000000000
+      internalID: 2383328089770939104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_6
+      rect:
+        serializedVersion: 2
+        x: 1932
+        y: 3542
+        width: 808
+        height: 1769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec378eed2d6c8c780800000000000000
+      internalID: -8662455274261941298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_7
+      rect:
+        serializedVersion: 2
+        x: 2866
+        y: 3542
+        width: 808
+        height: 1738
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea9c59c16eae247f0800000000000000
+      internalID: -629682723835491922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_8
+      rect:
+        serializedVersion: 2
+        x: 33
+        y: 1771
+        width: 870
+        height: 1769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b549ff5dccac8f00800000000000000
+      internalID: 1120460405386855860
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_9
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 1771
+        width: 870
+        height: 1738
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37825d7e8ff6a2b30800000000000000
+      internalID: 4263343112091674739
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_10
+      rect:
+        serializedVersion: 2
+        x: 1901
+        y: 1771
+        width: 870
+        height: 1769
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5872e8fe5aad8bfa0800000000000000
+      internalID: -5784633315133872251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlayerAbility-OW_11
+      rect:
+        serializedVersion: 2
+        x: 2866
+        y: 1771
+        width: 870
+        height: 1738
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03aa69aac3d3e7ea0800000000000000
+      internalID: -5873189533275215312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlayerAbility-OW_0: 2075264856832085636
+      PlayerAbility-OW_1: 7009352580622851656
+      PlayerAbility-OW_10: -5784633315133872251
+      PlayerAbility-OW_11: -5873189533275215312
+      PlayerAbility-OW_2: 5615408019794697758
+      PlayerAbility-OW_3: -7187076361571235217
+      PlayerAbility-OW_4: 4988279784331300202
+      PlayerAbility-OW_5: 2383328089770939104
+      PlayerAbility-OW_6: -8662455274261941298
+      PlayerAbility-OW_7: -629682723835491922
+      PlayerAbility-OW_8: 1120460405386855860
+      PlayerAbility-OW_9: 4263343112091674739
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
